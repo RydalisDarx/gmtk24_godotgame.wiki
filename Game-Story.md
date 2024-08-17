@@ -1,0 +1,1 @@
+We are a robot. We get knocked out of an apartment window at the start of the game. We land in the grass at the bottom, and then we climb up using the tree and the apartment's fire escape/side to get back up to our home. Along the way, we find various parts we can use to upgrade ourself.
